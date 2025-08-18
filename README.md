@@ -13,7 +13,6 @@ A decentralized lottery/raffle system built with Solidity and Foundry, utilizing
 - [Deployment](#deployment)
 - [Security](#security)
 - [Contributing](#contributing)
-- [License](#license)
 
 ## 🎯 About
 
@@ -366,10 +365,6 @@ Contributions are welcome! Please follow these steps:
 - Follow Solidity style guidelines
 - Add appropriate documentation
 - Ensure all tests pass before submitting
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🔗 Links
 
